@@ -52,10 +52,12 @@ def anti_triangle(h,w):
         print("*" * (round(average * integer)))
 anti_triangle(h,w)
 
-def hollow_square(h,w):
+def hollow_square(h, w):
     for i in range(h):
         if i == 0 or i == h-1:
-            print("*"* w)
+            print("*" * w)
+        elif w == 1:
+            print("*")
         else:
-            print("*"+ " " * (w-2) +"*")
+            print("*" + " " * (w - 2) + "*")
 hollow_square(h,w)
