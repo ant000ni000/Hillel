@@ -40,7 +40,7 @@ class BankAccount:
     def get_balance(self):
         return(self._balance)
 
-    def __str__(self) -> str:
+    def __str__(self):
         return f"Account number is {self.account_number}, its owner is {self.owner}, and owners balanse = {self._balance}"
     def __eq__(self, other):
         if isinstance(other, BankAccount):
