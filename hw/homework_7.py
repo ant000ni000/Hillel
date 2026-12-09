@@ -6,6 +6,16 @@
 # email.
 # Передбачити валідацію даних. При отриманні не валідних значень збуджувати відповідне виключення з відповідним повідомленням.
 import re, copy
+class NotEmptyDescriptor:
+    def __set_name__(self, owner, name):
+        self.private_name = f"_{name}"
+        self.public_name = name
+    def __get__(self, obj, objtype=None):
+        return getattr(obj, self.private_name)
+    def __set__(self, obj, value):
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f"{self.public_name.capitalize()}  cannot be empty")
+        setattr(obj, self.private_name, value)
 class AgeDescriptor:
     def __set_name__(self, owner, name):
         self.private_name = f"_{name}"
@@ -52,27 +62,13 @@ class SalaryDescriptor:
 class Person:
     age = AgeDescriptor()
     email = EmailDescriptor()
+    name = NotEmptyDescriptor()
+    surname = NotEmptyDescriptor()
     def __init__(self, name, surname, age, email):
         self.name = name
         self.surname = surname
         self.age = age
         self.email = email
-    @property
-    def name(self):
-        return self._name
-    @name.setter
-    def name(self, value):
-        if not isinstance(value, str) or not value.strip():
-            raise ValueError("First name cannot be empty")
-        self._name = value
-    @property
-    def surname(self):
-        return self._surname
-    @surname.setter
-    def surname(self, value):
-        if not isinstance(value, str) or not value.strip():
-            raise ValueError("Surname cannot be empty")
-        self._surname = value
 
     def __str__(self):
         return f"Name: {self.name}; Surname: {self.surname}; Age: {self.age}; Email: {self.email}"
@@ -82,6 +78,7 @@ class Person:
 # середній бал.
 class Student(Person):
     average_grade = AverageGradeDescriptor()
+    group = NotEmptyDescriptor()
     def __init__(self, name, surname, age, email, group, courses, average_grade):
         super().__init__(name, surname, age, email)
         self.group = group
@@ -89,17 +86,9 @@ class Student(Person):
         self.average_grade = average_grade
 
     @property
-    def group(self):
-        return self._group
-    @group.setter
-    def group(self, value):
-        if not isinstance(value, str) or not value.strip():
-            raise ValueError("Group must be a string and cannot be empty")
-        self._group = value
-    @property
     def courses(self):
         return self._courses
-    @courses.setter
+    @courses.setter #тут хотів зробити так, щоб це був список курсів та сетер принимав як строки так і списки
     def courses(self, value):
         if isinstance(value, str):
             if not value.strip():
@@ -141,26 +130,20 @@ class Student(Person):
 # погодинна ставка.
 class Teacher(Person):
     salary = SalaryDescriptor()
+    specialisation = NotEmptyDescriptor()
     def __init__(self, name, surname, age, email, specialisation, experience, salary):
         super().__init__(name, surname, age, email)
         self.specialisation = specialisation
         self.experience = experience
         self.salary = salary
-    @property
-    def specialisation(self):
-        return self._specialisation
-    @specialisation.setter
-    def specialisation(self, value):
-        if not isinstance(value, str) or not value.strip():
-            raise ValueError("Specialisation must be a string and cannot be empty")
-        self._specialisation = value
+
     @property
     def experience(self):
         return self._experience
     @experience.setter
     def experience(self, value):
         if not isinstance(value, int) or value < 0:
-            raise ValueError("Experience must be greater than 0")
+            raise ValueError("Experience must be integer and must greater than 0")
         self._experience = value
     def __str__(self):
         return f"Object is Teacher. Name: {self.name}; Surname: {self.surname}; Age: {self.age}; Email: {self.email}; Specialisation: {self.specialisation}; Experience: {self.experience}; Salary: {self.salary}"
@@ -189,26 +172,13 @@ class Teacher(Person):
 # посада;
 # рівень доступу.
 class Administrator(Person):
+    role = NotEmptyDescriptor()
+    access = NotEmptyDescriptor()
+
     def __init__(self, name, surname, age, email, role, access):
         super().__init__(name, surname, age, email)
         self.role = role
         self.access = access
-    @property
-    def role(self):
-        return self._role
-    @role.setter
-    def role(self, value):
-        if not isinstance(value, str) or not value.strip():
-            raise ValueError("Role must be string and cannot be empty")
-        self._role = value
-    @property
-    def access(self):
-        return self._access
-    @access.setter
-    def access(self, value):
-        if not isinstance(value, str) or not value.strip():
-            raise ValueError("Access must be string and cannot be empty")
-        self._access = value
     def __str__(self):
         return f"Object is Admin. Name: {self.name}; Surname: {self.surname}; Age: {self.age}; Email: {self.email}; Role: {self.role}, Access: {self._access}"
 
