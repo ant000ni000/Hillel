@@ -1,0 +1,16 @@
+========== SALES ANALYTICS ==========
+Total sales: 120
+Completed sales: 72
+Total revenue: 56210.00
+Average check: 780.69
+
+Most popular product: Monitor
+Highest revenue category: Electronics
+
+Top 5 products:
+1. Laptop - 16000.00
+2. Smartphone - 10400.00
+3. Monitor - 9900.00
+4. Office Chair - 8000.00
+5. Bookshelf - 3960.00
+=====================================
