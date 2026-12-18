@@ -1,0 +1,17 @@
+PyCharm is an integrated development environment (IDE) used for programming in Python. It provides code analysis, a graphical debugger, an integrated unit tester, integration with version control systems, and supports web development with Django. PyCharm is developed by the Czech company JetBrains and built on their IntelliJ platform.[4]
+
+PyCharm is cross-platform, working on Microsoft Windows, macOS, and Linux. Portions of PyCharm's source code are released under the Apache License[5] and available on GitHub, and a subscription is available to gain access to proprietary features.[6]
+
+Features
+Free version
+Python coding assistance and analysis, with code completion, syntax and error highlighting, linter integration, and quick fixes
+Project and code navigation: specialized project views, file structure views and quick jumping between files, classes, methods and usages
+Python code refactoring: including rename, update function signature, extract method, introduce variable, introduce constant, pull up, push down and others
+Integrated Python debugger
+Integrated unit testing, with line-by-line coverage
+Virtual environment, build tool and package management
+Embedded terminal and Python console
+Docker support
+HTML,[7] XML, JSON, YAML, Markdown support
+Spell- and grammar-checking[8]
+Version control integration: unified user interface for Mercurial, Git, Subversion, Perforce and CVS with changelists and merge, integration with GitHub and GitLab hosting services
