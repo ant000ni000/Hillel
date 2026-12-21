@@ -1,7 +1,6 @@
 import asyncio
 import random
 
-
 async def download_page(url: str):
     download_time = random.randint(1, 5)
     await asyncio.sleep(download_time)
@@ -15,11 +14,11 @@ async def main(urls: list):
     await asyncio.gather(*tasks)
 
 
-if __name__ == "__main__":
-    urls = [
+
+urls = [
     "https://www.youtube.com",
     "https://wikipedia.org",
     "https://www.google.com",
     "https://www.djangoproject.com",
     "https://www.codewars.com/"]
-    asyncio.run(main(urls))
+asyncio.run(main(urls))
