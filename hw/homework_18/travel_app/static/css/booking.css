@@ -1,0 +1,138 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f5ef;
+    color: #24352d;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #163d32;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a:hover {
+    color: #a4dfb9;
+}
+
+main {
+    flex: 1;
+    padding: 45px 20px;
+}
+
+.booking-card {
+    max-width: 520px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px #0000000d;
+}
+
+.subtitle {
+    color: #287a55;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.intro {
+    color: #64776d;
+    line-height: 1.6;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd8d0;
+    border-radius: 7px;
+    background: white;
+    color: #24352d;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #287a55;
+}
+
+button {
+    margin-top: 28px;
+    padding: 15px;
+    background: #287a55;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #163d32;
+}
+
+.success {
+    background: #e0f3e5;
+    color: #205c35;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+footer {
+    background: #163d32;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}

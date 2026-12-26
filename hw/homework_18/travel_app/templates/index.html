@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TourLand — Discover Europe</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/index.css') }}">
+</head>
+<body>
+
+    <header>
+        <a class="logo" href="{{ url_for('home') }}">TourLand.</a>
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('tours') }}">Tours</a>
+            <a href="{{ url_for('booking') }}">Booking</a>
+            <a href="{{ url_for('contact') }}">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <span class="subtitle">
+                Your next adventure starts here
+            </span>
+
+            <h1>Discover Europe.<br>Create unforgettable memories.</h1>
+
+            <p>
+                Explore breathtaking destinations, historic cities
+                and unique local experiences.
+            </p>
+
+            <a class="button" href="{{ url_for('tours') }}">
+                Explore our tours
+            </a>
+        </section>
+
+        <section class="features">
+            <h2>Why travel with us?</h2>
+
+            <div class="cards">
+                <article>
+                    <h3>Unique destinations</h3>
+                    <p>Discover Europe's hidden gems and iconic landmarks.</p>
+                </article>
+
+                <article>
+                    <h3>Local experts</h3>
+                    <p>Travel with experienced and passionate local guides.</p>
+                </article>
+
+                <article>
+                    <h3>Fair prices</h3>
+                    <p>Enjoy unforgettable experiences for every budget.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>© 2026 TourLand. All rights reserved.</footer>
+
+</body>
+</html>

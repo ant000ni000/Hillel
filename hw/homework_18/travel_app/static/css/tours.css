@@ -1,0 +1,146 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f5ef;
+    color: #24352d;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #163d32;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a:hover {
+    color: #a4dfb9;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.intro {
+    text-align: center;
+    color: #64776d;
+    margin-bottom: 40px;
+}
+
+.tour-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.tour-card {
+    background: white;
+    border-radius: 12px;
+    border-top: 4px solid #287a55;
+    padding: 25px;
+    box-shadow: 0 4px 15px #0000000a;
+    display: flex;
+    flex-direction: column;
+    transition: 0.2s;
+}
+
+.tour-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #00000012;
+}
+
+.tour-card h2 {
+    font-family: Georgia, serif;
+    margin: 10px 0;
+}
+
+.city {
+    color: #287a55;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.description {
+    color: #64776d;
+    line-height: 1.6;
+    flex: 1;
+}
+
+.date {
+    font-size: 14px;
+}
+
+.price {
+    color: #287a55;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.price span {
+    color: #64776d;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.button {
+    background: #287a55;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    margin-top: auto;
+}
+
+.button:hover {
+    background: #163d32;
+}
+
+footer {
+    background: #163d32;
+    color: white;
+    padding: 22px;
+    text-align: center;
+    font-size: 14px;
+}

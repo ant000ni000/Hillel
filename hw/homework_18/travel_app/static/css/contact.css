@@ -1,0 +1,116 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f5ef;
+    color: #24352d;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #163d32;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a:hover {
+    color: #a4dfb9;
+}
+
+main {
+    flex: 1;
+    padding: 45px 20px;
+}
+
+.contact-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px #0000000d;
+}
+
+.subtitle {
+    color: #287a55;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.intro {
+    color: #64776d;
+    line-height: 1.6;
+}
+
+.contact-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #e1e8e3;
+}
+
+.contact-item h3 {
+    color: #287a55;
+    margin-bottom: 10px;
+}
+
+.contact-item p {
+    margin: 6px 0;
+    line-height: 1.6;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 24px;
+    background: #287a55;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: #163d32;
+}
+
+footer {
+    background: #163d32;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
